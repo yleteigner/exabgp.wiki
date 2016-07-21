@@ -19,3 +19,4 @@ Then the messages sent to exabgp need to be prefixed by `announce ls_unicast`, f
 | ipv4_neighbor_address | Integer |
 
 `local_node` is used for both Link and Node NRLI, whereas the other attributes are used exclusively for Link NRLI.
+
